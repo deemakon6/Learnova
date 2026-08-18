@@ -1,5 +1,3 @@
-!pip install -q -U gradio requests
-
 import gradio as gr
 import requests
 import re

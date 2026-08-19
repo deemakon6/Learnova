@@ -1,6 +1,7 @@
 import gradio as gr
 import requests
 import re
+import os
 
 
 # =========================================================
@@ -1312,4 +1313,7 @@ with gr.Blocks(
 # 🚀 LAUNCH
 # =========================================================
 
-learnova_app.launch(share=True)
+learnova_app.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 10000))
+)
